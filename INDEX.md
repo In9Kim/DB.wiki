@@ -1,0 +1,41 @@
+**INDEX**
+
+### 1. 정의
+ > 색인: 어떤 내용에 대해 빨리 찾아보기 위해 먼저 보는 것
+ > 책의 목차를 생각하면 쉬움 (ex.책의 목차가 없으면 FTS(Full Table Scan), 있으면 Index 기능)
+
+### 2. 목적
+ > 대용량 데이터 조회 시 Select 조회 속도 향상 위함
+ > 단 Insert, Update, Delete 시 성능을 조금 희생
+
+### 3. 저장 공간
+ > Index도 하나의 DB 객체
+ > Oracle에선 스키마 객체
+
+### 4. 명령어
+ > 생성 : Create index "인덱스명" on "테이블명(컬럼명)";
+ > 삭제 : Drop index "인덱스명";
+
+### 5. 검색에 사용하는 알고리즘
+ - B+Tree
+ > 이진탐색 트리 종류 중 Balanced Tree의 약자
+ > 일반 이진탐색과 달리 균형을 이룸
+ > 왼쪽은 작은 값, 오른쪽은 큰 값
+ > 노드가 있어, max 개수를 넘으면 노드간 연결이 생김
+
+### 6. Clustered Index, Non-Clustered Index
+ - Clustered Index(군집 index)
+ > PK 생성시 자동 생성
+ > 테이블당 1개만 존재
+ > 데이터가 정렬된 상태
+ - Non-Clustered Index(비 군집 index)
+ > Unique 제약조건으로 컬럼 생성시 자동 생성
+ > Leaf 페이지에 데이터를 직접 갖고 있지 않음
+ > Clustered Index에 비해 약간 느리고, insert,delete,update 시 부하 적음
+
+### 7. 카디널리티
+ - 어떤 컬럼에 인덱스를 생성해야하는가?
+ > 중복된 수치가 낮은것
+
+### 8. 주의사항
+ - 사용하지 않는 index는 삭제(insert,delete,update 부하 방지)\
