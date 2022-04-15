@@ -19,19 +19,19 @@
  - 삭제 : Drop index "인덱스명";
 
 ### 5. 검색에 사용하는 알고리즘
- - B+Tree
+ > B+Tree
  - 이진탐색 트리 종류 중 Balanced Tree의 약자
  - 일반 이진탐색과 달리 균형을 이룸
  - 왼쪽은 작은 값, 오른쪽은 큰 값
  - 노드가 있어, max 개수를 넘으면 노드간 연결이 생김
 
 ### 6. Clustered Index, Non-Clustered Index
- - Clustered Index(군집 index)
+ > Clustered Index(군집 index)
  - PK 생성시 자동 생성
  - 테이블당 1개만 존재
  - 데이터가 정렬된 상태
 
- - Non-Clustered Index(비 군집 index)
+ > Non-Clustered Index(비 군집 index)
  - Unique 제약조건으로 컬럼 생성시 자동 생성
  - Leaf 페이지에 데이터를 직접 갖고 있지 않음
  - Clustered Index에 비해 약간 느리고, insert,delete,update 시 부하 적음
