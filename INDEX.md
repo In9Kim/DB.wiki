@@ -6,6 +6,7 @@
 
 ### 2. 목적
  > 대용량 데이터 조회 시 Select 조회 속도 향상 위함
+ > Index 컬럼 기준으로 Sorting이 되어서 저장 되어있음
  > 단 Insert, Update, Delete 시 성능을 조금 희생
 
 ### 3. 저장 공간
