@@ -34,6 +34,8 @@
  > Non-Clustered Index(비 군집 index)
  - Unique 제약조건으로 컬럼 생성시 자동 생성
  - Leaf 페이지에 데이터를 직접 갖고 있지 않음
+ - 노드로 구분되며, 키와 다음 노드의 주소값을 갖고 있음
+ - 정렬이 되어있지 않음
  - Clustered Index에 비해 약간 느리고, insert,delete,update 시 부하 적음
 
 ### 7. 카디널리티
