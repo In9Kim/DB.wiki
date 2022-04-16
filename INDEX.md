@@ -8,6 +8,7 @@
  - 대용량 데이터 조회 시 Select 조회 속도 향상 위함
  - Index 컬럼 기준으로 Sorting이 되어서 저장 되어있음
  - 단 Insert, Update, Delete 시 성능을 조금 희생 (index obj에 적재된 데이터에 대해서도 갱신을 시켜줘야하기 때문)
+(index엔 update 개념이 없어 delete 후 insert함)
  - 결합 index를 생성할 때 분별력이 높은걸 선행으로 설정할것(ex. id가 먼저)
 
 ### 3. 저장 공간
