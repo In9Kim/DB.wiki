@@ -19,11 +19,11 @@
  - 삭제 : Drop index "인덱스명";
 
 ### 5. 검색에 사용하는 알고리즘
- > B+Tree
+ > B-Tree
  - 이진탐색 트리 종류 중 Balanced Tree의 약자
  - 일반 이진탐색과 달리 균형을 이룸
  - 왼쪽은 작은 값, 오른쪽은 큰 값
- - 노드가 있어, max 개수를 넘으면 노드간 연결이 생김
+ - 첫째로 조건을 찾기 위해 수직 검색하고, 이후 수평 검색 한다
 
 ### 6. Clustered Index, Non-Clustered Index
  > Clustered Index(군집 index)
