@@ -28,7 +28,8 @@
 
 ### 6. Clustered Index, Non-Clustered Index
  > Clustered Index(군집 index)
-![CLUSTERED_INDEX](https://user-images.githubusercontent.com/34940219/163718308-933f77e1-ca9f-4155-9940-c0890cb2e4e8.png)
+![CLUSTERED_INDEX](https://user-images.githubusercontent.com/34940219/163718733-baa39d76-ac5f-47e6-bcb5-46406b745f64.png)
+
  - PK 생성시 자동 생성
  - 테이블당 1개만 존재
  - 데이터가 정렬된 상태
