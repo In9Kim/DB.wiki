@@ -28,10 +28,11 @@
 
 ### 6. Clustered Index, Non-Clustered Index
  > Clustered Index(군집 index)
+![CLUSTERED_INDEX](https://user-images.githubusercontent.com/34940219/163718308-933f77e1-ca9f-4155-9940-c0890cb2e4e8.png)
  - PK 생성시 자동 생성
  - 테이블당 1개만 존재
  - 데이터가 정렬된 상태
- - 키 값과 데이터 한세트로 구성
+ - 키 값과 page ID 한세트로 구성
  - 인덱스 페이지는 루트 페이지부터 리프 페이지(데이터 페이지)로 구성된다.
 
  > Non-Clustered Index(비 군집 index)
