@@ -36,8 +36,10 @@
  - 키 값과 page ID 한세트로 구성
  - 인덱스 페이지는 루트 페이지부터 리프 페이지(데이터 페이지)로 구성된다.
 
+
  > Non-Clustered Index(비 군집 index)
-![non-CLUSTERED_INDEX](https://user-images.githubusercontent.com/34940219/163811271-b92306c4-d957-4f4b-8fa7-88bf2f07413e.png)
+
+![non-CLUSTERED_INDEX](https://user-images.githubusercontent.com/34940219/163811976-8f68c977-8cb1-43f5-b4a4-73f61262e730.png)
 
  - Unique 제약조건으로 컬럼 생성시 자동 생성
  - root 노드부터 검색할 대상에 대해서 하나씩 찾아나감
