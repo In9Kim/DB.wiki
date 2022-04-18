@@ -28,6 +28,7 @@
 
 ### 6. Clustered Index, Non-Clustered Index
  > Clustered Index(군집 index)
+
 ![CLUSTERED_INDEX](https://user-images.githubusercontent.com/34940219/163718733-baa39d76-ac5f-47e6-bcb5-46406b745f64.png)
 
  - PK 생성시 자동 생성
