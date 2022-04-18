@@ -37,7 +37,8 @@
  - 인덱스 페이지는 루트 페이지부터 리프 페이지(데이터 페이지)로 구성된다.
 
  > Non-Clustered Index(비 군집 index)
-![non-CLUSTERED_INDEX](https://user-images.githubusercontent.com/34940219/163810948-6454df5e-8896-43bd-88bf-af5b7e6ba56f.png)
+![non-CLUSTERED_INDEX](https://user-images.githubusercontent.com/34940219/163811271-b92306c4-d957-4f4b-8fa7-88bf2f07413e.png)
+
  - Unique 제약조건으로 컬럼 생성시 자동 생성
  - root 노드부터 검색할 대상에 대해서 하나씩 찾아나감
  - Leaf 페이지에 데이터를 직접 갖고 있지 않음
