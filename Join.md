@@ -28,6 +28,9 @@
 
 
 ### 3. Hash JOIN
+ >![hash](https://user-images.githubusercontent.com/34940219/164244207-b885f469-501b-4d2b-9fa1-7314590c6067.png)
+
+
  > Hash란?
  1. 데이터를 다루는 기법 중에 하나로 검색과 저장이 아주 빠르게 진행 됨
  2. 데이터의 value 값을 배열의 인덱스인 정수로 변환함
