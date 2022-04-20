@@ -48,5 +48,7 @@
  - Driving 테이블은 존재하지만 Inner Table의 컬럼 수가 너무 많은 경우
  - Inner Table 내에 index가 없는 경우
  - `NL Join이 효율적이지 않을 때 차선책`
+
+ > 주의 점
  - 야간 배치를 수행할 때 좋음
- - FTS 수행 시간 고려
+ - FTS 수행 시간 고려(양쪽 테이블 모두 읽어서 Join 해야 하기 때문)
