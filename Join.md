@@ -23,6 +23,11 @@
  - SQL에서 결합은 한 번에 두 개의 테이블만 결합하므로 본질적으로 이중 반복과 같은 의미
  - Random Access 방식으로 데이터를 조회함 (ex.index scan)
 
+ > 장점
+ - 작은 driving table + inner table의 index 조건이 있다면 굉장히 빠름
+ - 메모리 또는 디스크 소비가 적으므로 OLTP(Online transaction processing) 에 적합
+ - non-equi join에도 적합
+
  > 단점
  - Inner Table이 너무 큰 경우 속도가 지연될 수 있음
 
@@ -57,6 +62,14 @@
  - 야간 배치를 수행할 때 좋음
  - FTS 수행 시간 고려(양쪽 테이블 모두 읽어서 Join 해야 하기 때문)
 
+ > 장점
+ - 대규모 테이블 결합할 때 적합
+ 
+ > 단점
+ - 메모리 소비량이 큰 OLTP에 부적합
+ - 메모리 부족이 일어나면 temp 탈락 발생
+ - equi join만 가능
+
 ### 4. SMJ(Sort Merge Join)
  > ![smj](https://user-images.githubusercontent.com/34940219/164473779-0591c7b6-b78a-41e1-80fd-0c5e861efc60.png)
 
@@ -73,3 +86,12 @@
  > 유용한 경우
  - SMJ 결합 자체에 걸리는시간은 결합 대상 레코드 수가 많더라도 나쁘지 않지만, 테이블 정렬에 많은 시간과 리소스 요구할 가능성 있음
  - 정렬을 생략할 수 있는 경우라면 고려해볼 것(나머지 경우엔 nl과 hash과 우선)
+
+ > 장점
+ - 대규모 테이블 결합할 때 적합
+ - non-equi join도 가능
+ 
+ > 단점
+ - 메모리 소비량이 큰 OLTP에 부적합
+ - 메모리 부족이 일어나면 temp 탈락 발생
+ - 정렬되어있지 않다면 비효율
